@@ -1,13 +1,14 @@
-## Satzung des Vereins Vermögensteuer Jetzt
-
-### § 1 Name, Sitz, Geschäftsjahr
+# Satzung des Vereins Vermögensteuer Jetzt
+  
+  
+## § 1 Name, Sitz, Geschäftsjahr
 1. Der Verein führt den Namen *Vermögensteuer Jetzt*.
 2. Er soll in das Vereinsregister eingetragen werden und führt danach den Zusatz „e.V.“.
 3. Der Verein hat seinen Sitz in Darmstadt.
 4. Das Geschäftsjahr ist das Kalenderjahr.
 
 
-### § 2 Zweck
+## § 2 Zweck
 1. Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des
 Abschnitts "Steuerbegünstigte Zwecke" der Abgabenordnung.
 
@@ -33,9 +34,7 @@ b) Erstellung von Informationsmaterialien und anderen Publikationen und
 c) Bildungsarbeit, zum Beispiel durch durch Seminare, Workshops oder die Erstellung von Bildungsmaterialien, die Bedeutung für Steuergerechtigkeit haben.
 
 
-
-
-### § 3 Gemeinnützigkeit
+## § 3 Gemeinnützigkeit
 1. Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige  Zwecke im Sinne des Abschnitts
 „Steuerbegünstigte Zwecke“ der Abgabenordnung.
 2. Der Verein ist selbstlos tätig; er verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke.
@@ -43,7 +42,7 @@ c) Bildungsarbeit, zum Beispiel durch durch Seminare, Workshops oder die Erstell
 4. Es darf keine Person durch Ausgaben, die dem Zweck der Körperschaft fremd sind oder durch unverhältnismäßig hohe Vergütungen begünstigt werden.
 
 
-### § 4 Mitgliedschaft
+## § 4 Mitgliedschaft
 1. Mitglied des Vereins kann jede natürliche und juristische Person werden.
 2. Über die Aufnahme entscheidet nach schriftlichem Antrag der Vorstand. Bei Minderjährigen ist der Aufnahmeantrag von dem/den gesetzlichen Vertreter/n zu stellen.
 3. Der Austritt aus dem Verein ist jederzeit zulässig. Er muss schriftlichm gegenüber dem Vorstand erklärt werden.
@@ -53,21 +52,21 @@ c) Bildungsarbeit, zum Beispiel durch durch Seminare, Workshops oder die Erstell
 6. Das ausgetretene oder ausgeschlossene Mitglied hat keinen Anspruch gegenüber dem Vereinsvermögen.
 
 
-### § 5 Mitgliedsbeiträge
+## § 5 Mitgliedsbeiträge
 Von den Mitgliedern wird ein Jahresbeitrag erhoben, dessen Höhe die Mitgliederversammlung festsetzt.
 
 
-### § 6 Organe des Vereins
+## § 6 Organe des Vereins
 Organe des Vereins sind der Vorstand und die Mitgliederversammlung.
 
 
-### § 7 Vorstand
+## § 7 Vorstand
 1. Der Gesamtvorstand des Vereins besteht aus der oder dem Vorsitzenden.
 2. Der vertretungsberechtigte Vorstand im Sinne des § 26 BGB besteht aus der oder dem 1. Vorsitzenden.
 3. Der Vorstand wird von der Mitgliederversammlung auf die Dauer von zwei Jahren gewählt. Er bleibt jedoch so lange im Amt, bis eine wirksame Neuwahl erfolgt ist.
 
 
-### § 8 Mitgliederversammlung
+## § 8 Mitgliederversammlung
 1. Die ordentliche Mitgliederversammlung findet einmal jährlich statt.
 2. Außerdem muss eine Mitgliederversammlung einberufen werden, wenn das Interesse des Vereins dies erfordert oder wenn mindestens 1/10 aller Mitglieder die Einberufung schriftlich unter Angabe des Zwecks und der Gründe verlangt.
 3. Jede Mitgliederversammlung ist vom Vorstand schriftlich unter Einhaltung einer Einladungsfrist von zwei Wochen und unter Angabe der Tagesordnung einzuberufen.
@@ -77,14 +76,21 @@ Organe des Vereins sind der Vorstand und die Mitgliederversammlung.
 7. Über die Beschlüsse der Mitgliederversammlung ist ein Protokoll aufzunehmen, das vom Versammlungsleiter und vom Protokollführer zu unterschreiben ist.
 
 
-### § 9 Auflösung
+## § 9 Auflösung
 1. Die Auflösung des Vereins kann nur in einer zu diesem Zweck einberufenen Mitgliederversammlung beschlossen werden. Zur Auflösung des Vereins ist eine Mehrheit von ¾ der abgegebenen gültigen Stimmen erforderlich.
 2. Bei Auflösung des Vereins, Entzug der Rechtsfähigkeit oder bei Wegfall steuerbegünstigter Zwecke fällt das Vermögen des Vereins an die gemeinnützige Gesellschaft Finanzwende-Recherche.
-  
-<br>
-<br>
-<br>
-_______________________, den ______________
 
-<br>
+\
+\
+\
+\
+\
+Darmstadt, den ______________
+\
+\
 Unterschrift von mindestens sieben Vereinsmitgliedern
+\
+\
+\
+Stand:
+![Version](https://img.shields.io/github/v/release/Vermogensteuer-jetzt/Satzung)

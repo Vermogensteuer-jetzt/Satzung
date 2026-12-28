@@ -24,12 +24,16 @@ jobs:
             echo "::notice::Der Commit von Tag $GITHUB_REF_NAME ist nicht auf main, kein Release."
           fi
 
+      - name: Release-Tag ins Markdown einsetzen
+        if: steps.check.outputs.on_main == 'true'
+        run: perl -pi -e 's/!?\[Version\]\([^)]*\)/Version $ENV{GITHUB_REF_NAME}/g' "$INPUT"
+
       - name: Markdown zu PDF konvertieren
         if: steps.check.outputs.on_main == 'true'
         uses: docker://pandoc/latex:3.14
         with:
           args: >-
-            "Satzung.md"
+            "README.md"
             --output="Satzung.pdf"
             --pdf-engine=xelatex
             --variable=geometry:margin=2.5cm
