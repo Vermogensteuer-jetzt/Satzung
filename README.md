@@ -10,21 +10,21 @@
 
 ## § 2 Zweck
   1. Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts "Steuerbegünstigte Zwecke" der Abgabenordnung.
-\
+<br>
 
   2. Zwecke des Vereins sind
 (a) die Förderung der Bildung in Bezug auf Steuergerechtigkeit;
 (b) die Förderung des Umweltschutzes durch Abbau umweltschädlicher Steuern und Subventionen;
 (c) die Förderung der Kriminalprävention in Bezug auf Geldwäsche und Steuerstraftaten;
 (d) die Förderung des demokratischen Staatswesens in Bezug auf Steuern und Steuergerechtigkeit.
-\
+<br>
 
   3. Ziele der Vereinstätigkeiten sind insbesondere:
 (a) Schaffung eines solidarischen, gerechten und ökologisch förderlichen Steuersystems in Deutschland, insbesondere durch die Besteuerung hoher Vermögen;
 (b) Abbau umweltschädlicher Steuern und Subventionen und die Umsetzung sozial gerechter ökologischer Finanzreformen;
 (c) Bekämpfung von Steueroasen und Schattenfinanzplätzen sowie von Steuerflucht, Steuerhinterziehung und Geldwäsche;
 (d) Verstärkte internationale Steuerkooperation insbesondere in der EU zur Umsetzung der obigen Ziele.
-\
+<br>
 
   4. Der Satzungszweck wird insbesondere verwirklicht durch:
 (a) Werbung, Informations-, Presse- und Öffentlichkeitsarbeit,
@@ -79,13 +79,10 @@ Organe des Vereins sind der Vorstand und die Mitgliederversammlung.
 \
 \
 \
-\
-\
 Darmstadt, den ______________
 \
 \
 Unterschrift von mindestens sieben Vereinsmitgliedern
-\
 \
 \
 Stand:
