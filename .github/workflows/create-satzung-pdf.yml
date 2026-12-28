@@ -1,0 +1,45 @@
+name: PDF-Release
+
+on:
+  push:
+    tags: ["**"] # jeder beliebige Tag-Name
+
+permissions:
+  contents: write # nötig, um Releases anzulegen
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # ganze Historie, für die Prüfung auf main
+
+      - name: Prüfen, ob der Tag auf main liegt
+        id: check
+        run: |
+          if git merge-base --is-ancestor HEAD origin/main; then
+            echo "on_main=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Der Commit von Tag $GITHUB_REF_NAME ist nicht auf main, kein Release."
+          fi
+
+      - name: Markdown zu PDF konvertieren
+        if: steps.check.outputs.on_main == 'true'
+        uses: docker://pandoc/latex:3.14
+        with:
+          args: >-
+            "Satzung.md"
+            --output="Satzung.pdf"
+            --pdf-engine=xelatex
+            --variable=geometry:margin=2.5cm
+
+      - name: Release veröffentlichen
+        if: steps.check.outputs.on_main == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "Satzung \
+            --verify-tag \
+            --title "$GITHUB_REF_NAME" \
+            --generate-notes
